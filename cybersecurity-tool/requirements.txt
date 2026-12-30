@@ -1,0 +1,10 @@
+# OpenIntel Requirements
+ pillow==10.1.0  # PIL/Pillow - Image EXIF extraction
+
+# The following modules work without extra install:
+# - IP scanning (built-in socket)
+# - Phone validation (built-in re)
+# - Email analysis (built-in re, json)
+# - File metadata (built-in os)
+# - JSON analysis (built-in json)
+# - Port scanning (built-in socket, concurrent.futures)
